@@ -261,8 +261,8 @@
     <li><a href="#precios">Precios</a></li>
     <li><a href="#servicios">Servicios</a></li>
     <li><a href="#packs">Packs</a></li>
+    <li><a href="#cobertura">Cobertura</a></li>
     <li><a href="#valoraciones">Valoraciones</a></li>
-    <li><a href="#contacto" class="btn-nav">Presupuesto gratis</a></li>
   </ul>
 </nav>
 
@@ -289,10 +289,6 @@
       </div>
     </div>
     <p class="hero-sub">Precio claro, justo y sin sorpresas. Presupuesto gratuito tras visita al terreno.</p>
-    <div class="btn-group">
-      <a href="#contacto" class="btn-primary">📞 Pedir presupuesto gratis</a>
-      <a href="https://wa.me/34628354274" class="btn-whatsapp">💬 WhatsApp</a>
-    </div>
     <div class="hero-badges">
       <span class="hero-badge">Presupuesto sin compromiso</span>
       <span class="hero-badge">Trato cercano y de confianza</span>
@@ -346,10 +342,6 @@
     💡 <strong>Nota:</strong> La tala de árboles, poda de palmeras, mantenimiento periódico y otros servicios especializados se presupuestan <strong>siempre por separado</strong>, ya que su coste depende del tipo, tamaño y cantidad. Consulta sin compromiso.
   </div>
 
-  <div style="display:flex; gap:1rem; flex-wrap:wrap;" class="reveal">
-    <a href="#contacto" class="btn-primary">Pedir presupuesto gratis</a>
-    <a href="https://wa.me/34628354274" class="btn-whatsapp">💬 Consultar por WhatsApp</a>
-  </div>
 </section>
 
 <!-- MAIN SERVICES -->
@@ -439,7 +431,6 @@
         <li>Vaciado de residuos si los hubiera</li>
       </ul>
       <div class="pack-price">Tarifa estándar <small>(17€/h o 1€/m² según tamaño)</small></div>
-      <a href="#contacto" class="btn-pack">Pedir presupuesto</a>
     </div>
 
     <div class="pack-card featured">
@@ -455,7 +446,6 @@
         <li>Precio preferente en servicios adicionales</li>
       </ul>
       <div class="pack-price">Consultar precio <small>(depende del terreno y frecuencia)</small></div>
-      <a href="#contacto" class="btn-pack btn-pack-fill">Pedir presupuesto</a>
     </div>
 
     <div class="pack-card">
@@ -470,7 +460,6 @@
         <li>Retirada total de material vegetal</li>
       </ul>
       <div class="pack-price">Consultar precio <small>(varía según árboles y m²)</small></div>
-      <a href="#contacto" class="btn-pack">Pedir presupuesto</a>
     </div>
 
   </div>
@@ -520,11 +509,214 @@
   </div>
 </section>
 
+<!-- COBERTURA -->
+<section id="cobertura" style="background:var(--ink);color:var(--white);padding:5.5rem 5%;">
+  <div class="section-eyebrow reveal" style="color:rgba(255,255,255,0.5);">Zona de servicio</div>
+  <h2 class="reveal" style="color:var(--white);">Atendemos toda<br>la isla de <em style="font-style:italic;color:var(--leaf-lt);">Tenerife</em></h2>
+  <p class="section-intro reveal" style="color:rgba(255,255,255,0.65);margin-bottom:2rem;">Los 31 municipios de la isla. Pasa el ratón sobre cualquiera para verlo.</p>
+
+  <div class="reveal" style="display:flex;gap:3rem;align-items:flex-start;flex-wrap:wrap;">
+
+    <!-- SVG MAP -->
+    <div style="flex:1;min-width:300px;max-width:600px;">
+      <svg id="tenerifemap" viewBox="0 0 600 340" style="width:100%;filter:drop-shadow(0 8px 24px rgba(0,0,0,0.4));" xmlns="http://www.w3.org/2000/svg">
+        <!-- Fondo isla aproximado -->
+        <defs>
+          <radialGradient id="islandGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#4A8C2A" stop-opacity="0.15"/>
+            <stop offset="100%" stop-color="#4A8C2A" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+
+        <!-- Silueta simplificada de Tenerife -->
+        <ellipse cx="300" cy="170" rx="270" ry="130" fill="url(#islandGlow)"/>
+
+        <!-- Municipios como círculos interactivos -->
+        <!-- Área Metropolitana -->
+        <g class="municipio" data-name="Santa Cruz de Tenerife" data-zona="Área Metropolitana">
+          <circle cx="370" cy="130" r="14" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="370" y="134" text-anchor="middle" font-size="7" fill="white" font-family="DM Sans">S.Cruz</text>
+        </g>
+        <g class="municipio" data-name="La Laguna" data-zona="Área Metropolitana">
+          <circle cx="340" cy="105" r="13" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="340" y="109" text-anchor="middle" font-size="7" fill="white" font-family="DM Sans">Laguna</text>
+        </g>
+        <g class="municipio" data-name="Tegueste" data-zona="Área Metropolitana">
+          <circle cx="308" cy="88" r="10" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="308" y="92" text-anchor="middle" font-size="6.5" fill="white" font-family="DM Sans">Tegueste</text>
+        </g>
+        <g class="municipio" data-name="El Rosario" data-zona="Área Metropolitana">
+          <circle cx="400" cy="148" r="10" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="400" y="152" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">El Rosario</text>
+        </g>
+        <g class="municipio" data-name="Candelaria" data-zona="Área Metropolitana">
+          <circle cx="428" cy="168" r="10" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="428" y="172" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">Candelaria</text>
+        </g>
+
+        <!-- Norte -->
+        <g class="municipio" data-name="La Orotava" data-zona="Norte">
+          <circle cx="225" cy="105" r="13" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="225" y="109" text-anchor="middle" font-size="6.5" fill="white" font-family="DM Sans">La Orotava</text>
+        </g>
+        <g class="municipio" data-name="Puerto de la Cruz" data-zona="Norte">
+          <circle cx="195" cy="82" r="12" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="195" y="86" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">Pto.Cruz</text>
+        </g>
+        <g class="municipio" data-name="Los Realejos" data-zona="Norte">
+          <circle cx="163" cy="92" r="10" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="163" y="96" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">Realejos</text>
+        </g>
+        <g class="municipio" data-name="La Victoria" data-zona="Norte">
+          <circle cx="270" cy="85" r="9" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="270" y="89" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">La Victoria</text>
+        </g>
+        <g class="municipio" data-name="Santa Úrsula" data-zona="Norte">
+          <circle cx="248" cy="90" r="9" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="248" y="94" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">Sta.Úrsula</text>
+        </g>
+        <g class="municipio" data-name="Tacoronte" data-zona="Norte">
+          <circle cx="290" cy="95" r="10" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="290" y="99" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">Tacoronte</text>
+        </g>
+        <g class="municipio" data-name="El Sauzal" data-zona="Norte">
+          <circle cx="312" cy="88" r="9" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="312" y="91" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">El Sauzal</text>
+        </g>
+        <g class="municipio" data-name="La Matanza" data-zona="Norte">
+          <circle cx="268" cy="76" r="8" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="268" y="80" text-anchor="middle" font-size="5.5" fill="white" font-family="DM Sans">Matanza</text>
+        </g>
+
+        <!-- Noroeste -->
+        <g class="municipio" data-name="Icod de los Vinos" data-zona="Noroeste">
+          <circle cx="128" cy="110" r="11" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="128" y="114" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">Icod</text>
+        </g>
+        <g class="municipio" data-name="Garachico" data-zona="Noroeste">
+          <circle cx="105" cy="118" r="9" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="105" y="122" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">Garachico</text>
+        </g>
+        <g class="municipio" data-name="Los Silos" data-zona="Noroeste">
+          <circle cx="75" cy="128" r="9" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="75" y="132" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">Los Silos</text>
+        </g>
+        <g class="municipio" data-name="Buenavista del Norte" data-zona="Noroeste">
+          <circle cx="55" cy="148" r="9" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="55" y="152" text-anchor="middle" font-size="5.5" fill="white" font-family="DM Sans">Buenavista</text>
+        </g>
+        <g class="municipio" data-name="El Tanque" data-zona="Noroeste">
+          <circle cx="95" cy="140" r="8" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="95" y="144" text-anchor="middle" font-size="5.5" fill="white" font-family="DM Sans">El Tanque</text>
+        </g>
+        <g class="municipio" data-name="Santiago del Teide" data-zona="Noroeste">
+          <circle cx="120" cy="165" r="10" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="120" y="169" text-anchor="middle" font-size="5.5" fill="white" font-family="DM Sans">Stgo.Teide</text>
+        </g>
+
+        <!-- Interior -->
+        <g class="municipio" data-name="La Guancha" data-zona="Interior">
+          <circle cx="148" cy="130" r="9" fill="#3A6B35" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="148" y="134" text-anchor="middle" font-size="5.5" fill="white" font-family="DM Sans">La Guancha</text>
+        </g>
+        <g class="municipio" data-name="San Juan de la Rambla" data-zona="Interior">
+          <circle cx="165" cy="115" r="8" fill="#3A6B35" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="165" y="119" text-anchor="middle" font-size="5" fill="white" font-family="DM Sans">S.J.Rambla</text>
+        </g>
+        <g class="municipio" data-name="Vilaflor" data-zona="Interior">
+          <circle cx="248" cy="200" r="9" fill="#3A6B35" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="248" y="204" text-anchor="middle" font-size="5.5" fill="white" font-family="DM Sans">Vilaflor</text>
+        </g>
+
+        <!-- Sur -->
+        <g class="municipio" data-name="Adeje" data-zona="Sur">
+          <circle cx="165" cy="225" r="13" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="165" y="229" text-anchor="middle" font-size="7" fill="white" font-family="DM Sans">Adeje</text>
+        </g>
+        <g class="municipio" data-name="Arona" data-zona="Sur">
+          <circle cx="225" cy="245" r="12" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="225" y="249" text-anchor="middle" font-size="7" fill="white" font-family="DM Sans">Arona</text>
+        </g>
+        <g class="municipio" data-name="Granadilla de Abona" data-zona="Sur">
+          <circle cx="298" cy="248" r="11" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="298" y="252" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">Granadilla</text>
+        </g>
+        <g class="municipio" data-name="San Miguel de Abona" data-zona="Sur">
+          <circle cx="348" cy="238" r="10" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="348" y="242" text-anchor="middle" font-size="5.5" fill="white" font-family="DM Sans">San Miguel</text>
+        </g>
+        <g class="municipio" data-name="Arico" data-zona="Sur">
+          <circle cx="390" cy="220" r="10" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="390" y="224" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">Arico</text>
+        </g>
+        <g class="municipio" data-name="Fasnia" data-zona="Sur">
+          <circle cx="428" cy="200" r="9" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="428" y="204" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">Fasnia</text>
+        </g>
+        <g class="municipio" data-name="Arafo" data-zona="Sur">
+          <circle cx="455" cy="185" r="9" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="455" y="189" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">Arafo</text>
+        </g>
+        <g class="municipio" data-name="Güímar" data-zona="Sur">
+          <circle cx="450" cy="163" r="10" fill="#2D5A1B" stroke="#4A8C2A" stroke-width="2"/>
+          <text x="450" y="167" text-anchor="middle" font-size="6" fill="white" font-family="DM Sans">Güímar</text>
+        </g>
+
+        <!-- Tooltip -->
+        <g id="mapTooltip" style="display:none;">
+          <rect id="tooltipBg" rx="5" ry="5" fill="#1A2210" stroke="#4A8C2A" stroke-width="1.5"/>
+          <text id="tooltipName" font-size="9" fill="white" font-family="DM Sans" font-weight="600"/>
+          <text id="tooltipZona" font-size="7.5" fill="#4A8C2A" font-family="DM Sans"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- LISTA POR ZONAS -->
+    <div style="flex:1;min-width:260px;">
+      <div style="display:flex;flex-direction:column;gap:1.2rem;">
+
+        <div>
+          <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--leaf-lt);margin-bottom:0.5rem;">🏙️ Área Metropolitana</div>
+          <div style="font-size:0.88rem;color:rgba(255,255,255,0.7);line-height:1.9;">Santa Cruz de Tenerife · La Laguna · Tegueste · El Rosario · Candelaria</div>
+        </div>
+
+        <div>
+          <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--leaf-lt);margin-bottom:0.5rem;">🌿 Norte</div>
+          <div style="font-size:0.88rem;color:rgba(255,255,255,0.7);line-height:1.9;">La Orotava · Puerto de la Cruz · Los Realejos · Santa Úrsula · La Victoria · Tacoronte · El Sauzal · La Matanza</div>
+        </div>
+
+        <div>
+          <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--leaf-lt);margin-bottom:0.5rem;">🌊 Noroeste</div>
+          <div style="font-size:0.88rem;color:rgba(255,255,255,0.7);line-height:1.9;">Icod de los Vinos · Garachico · Los Silos · Buenavista del Norte · El Tanque · Santiago del Teide</div>
+        </div>
+
+        <div>
+          <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--leaf-lt);margin-bottom:0.5rem;">⛰️ Interior</div>
+          <div style="font-size:0.88rem;color:rgba(255,255,255,0.7);line-height:1.9;">La Guancha · San Juan de la Rambla · Vilaflor</div>
+        </div>
+
+        <div>
+          <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--leaf-lt);margin-bottom:0.5rem;">☀️ Sur</div>
+          <div style="font-size:0.88rem;color:rgba(255,255,255,0.7);line-height:1.9;">Adeje · Arona · Granadilla de Abona · San Miguel de Abona · Arico · Fasnia · Arafo · Güímar</div>
+        </div>
+
+        <div style="margin-top:0.5rem;padding:1rem 1.2rem;background:rgba(74,140,42,0.15);border:1px solid rgba(74,140,42,0.3);border-radius:8px;font-size:0.85rem;color:rgba(255,255,255,0.8);">
+          📍 <strong style="color:white;">31 municipios cubiertos.</strong> Atendemos toda la isla sin excepción. Presupuesto gratuito en cualquier zona.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <!-- REVIEWS -->
 <section id="valoraciones">
   <div class="section-eyebrow reveal">Valoraciones</div>
   <h2 class="reveal">Lo que opinan<br>nuestros clientes</h2>
   <p class="section-intro reveal">¿Has trabajado con nosotros? Deja tu valoración y ayuda a otros propietarios a conocernos.</p>
+
+  <!-- Resumen de puntuación media -->
+  <div id="reviewsSummary" style="display:none;gap:1.5rem;align-items:center;margin-bottom:2rem;flex-wrap:wrap;"></div>
 
   <!-- Lista de reseñas (se rellena dinámicamente) -->
   <div class="reviews-list" id="reviewsList"></div>
@@ -639,28 +831,120 @@
     });
   });
 
-  // Reviews stored in memory
-  let reviews = [];
+  // Mapa interactivo — tooltip al pasar el ratón
+  document.querySelectorAll('.municipio').forEach(m => {
+    m.style.cursor = 'pointer';
+    m.addEventListener('mouseenter', function(e) {
+      const name = this.dataset.name;
+      const zona = this.dataset.zona;
+      const circle = this.querySelector('circle');
+      circle.setAttribute('fill', '#5AA830');
+      circle.setAttribute('r', parseFloat(circle.getAttribute('r')) + 3);
+
+      const tooltip = document.getElementById('mapTooltip');
+      const bg = document.getElementById('tooltipBg');
+      const tName = document.getElementById('tooltipName');
+      const tZona = document.getElementById('tooltipZona');
+
+      tName.textContent = name;
+      tZona.textContent = zona;
+
+      const cx = parseFloat(circle.getAttribute('cx'));
+      const cy = parseFloat(circle.getAttribute('cy'));
+
+      tName.setAttribute('x', cx);
+      tName.setAttribute('y', cy - 22);
+      tName.setAttribute('text-anchor', 'middle');
+      tZona.setAttribute('x', cx);
+      tZona.setAttribute('y', cy - 12);
+      tZona.setAttribute('text-anchor', 'middle');
+
+      const w = Math.max(name.length, zona.length) * 5.5 + 16;
+      bg.setAttribute('x', cx - w/2);
+      bg.setAttribute('y', cy - 34);
+      bg.setAttribute('width', w);
+      bg.setAttribute('height', 28);
+
+      tooltip.style.display = 'block';
+    });
+    m.addEventListener('mouseleave', function() {
+      const circle = this.querySelector('circle');
+      circle.setAttribute('fill', '#2D5A1B');
+      circle.setAttribute('r', parseFloat(circle.getAttribute('r')) - 3);
+      document.getElementById('mapTooltip').style.display = 'none';
+    });
+  });
+
+  // Reviews — guardadas en localStorage para que persistan al recargar
+  const STORAGE_KEY = 'limpieza_tenerife_reviews';
+
+  function loadReviews() {
+    try {
+      return JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
+    } catch(e) {
+      return [];
+    }
+  }
+
+  function saveReviews(reviews) {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(reviews));
+    } catch(e) {}
+  }
+
+  function averageStars(reviews) {
+    if (!reviews.length) return 0;
+    return (reviews.reduce((a, r) => a + r.stars, 0) / reviews.length).toFixed(1);
+  }
 
   function renderReviews() {
+    const reviews = loadReviews();
     const list = document.getElementById('reviewsList');
     const empty = document.getElementById('reviewsEmpty');
+    const summary = document.getElementById('reviewsSummary');
+
     if (reviews.length === 0) {
       empty.style.display = 'block';
       list.innerHTML = '';
+      summary.style.display = 'none';
       return;
     }
+
     empty.style.display = 'none';
-    list.innerHTML = reviews.map(r => `
+
+    // Resumen de puntuación
+    const avg = averageStars(reviews);
+    const fullStars = Math.round(avg);
+    summary.style.display = 'flex';
+    summary.innerHTML = `
+      <div style="text-align:center;padding:1.5rem 2rem;background:var(--leaf-pale);border:1px solid var(--border);border-radius:10px;min-width:160px;">
+        <div style="font-family:'DM Serif Display',serif;font-size:3rem;color:var(--leaf);line-height:1;">${avg}</div>
+        <div style="font-size:1.2rem;margin:0.3rem 0;">${'⭐'.repeat(fullStars)}${'☆'.repeat(5-fullStars)}</div>
+        <div style="font-size:0.8rem;color:var(--ink-soft);">${reviews.length} valoración${reviews.length !== 1 ? 'es' : ''}</div>
+      </div>
+    `;
+
+    list.innerHTML = reviews.map((r, i) => `
       <div class="review-card">
         <div class="review-card-header">
           <div class="review-author">${r.name}${r.location ? ' · <span style="color:var(--gold);font-weight:400">' + r.location + '</span>' : ''}</div>
-          <div class="review-date">${r.date}</div>
+          <div style="display:flex;align-items:center;gap:0.8rem;">
+            <div class="review-date">${r.date}</div>
+            <button onclick="deleteReview(${i})" title="Eliminar" style="background:none;border:none;cursor:pointer;color:var(--border);font-size:0.9rem;padding:0;transition:color .2s;" onmouseover="this.style.color='#c0392b'" onmouseout="this.style.color='var(--border)'">✕</button>
+          </div>
         </div>
         <div class="review-stars">${'⭐'.repeat(r.stars)}</div>
         <div class="review-text">${r.text}</div>
       </div>
     `).join('');
+  }
+
+  function deleteReview(index) {
+    if (!confirm('¿Eliminar esta valoración?')) return;
+    const reviews = loadReviews();
+    reviews.splice(index, 1);
+    saveReviews(reviews);
+    renderReviews();
   }
 
   function submitReview() {
@@ -671,17 +955,28 @@
       alert('Por favor rellena tu nombre, puntuación y comentario.');
       return;
     }
+    const reviews = loadReviews();
     const now = new Date();
     reviews.unshift({
       name, location, text, stars: selectedStars,
       date: now.toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' })
     });
+    saveReviews(reviews);
     renderReviews();
     document.getElementById('reviewName').value = '';
     document.getElementById('reviewLocation').value = '';
     document.getElementById('reviewText').value = '';
     selectedStars = 0;
     stars.forEach(s => { s.classList.remove('active','inactive'); });
+
+    // Confirmación visual
+    const btn = document.querySelector('.btn-review-submit');
+    btn.textContent = '¡Valoración publicada! ✓';
+    btn.style.background = '#25a244';
+    setTimeout(() => {
+      btn.textContent = 'Publicar valoración';
+      btn.style.background = '';
+    }, 3000);
   }
 
   renderReviews();
